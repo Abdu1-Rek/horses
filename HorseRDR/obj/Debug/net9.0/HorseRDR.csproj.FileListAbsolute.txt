@@ -30,3 +30,4 @@ K:\ORIS\HorsesRDR\HorseRDR\HorseRDR\obj\Debug\net9.0\refint\HorseRDR.dll
 K:\ORIS\HorsesRDR\HorseRDR\HorseRDR\obj\Debug\net9.0\HorseRDR.pdb
 K:\ORIS\HorsesRDR\HorseRDR\HorseRDR\obj\Debug\net9.0\HorseRDR.genruntimeconfig.cache
 K:\ORIS\HorsesRDR\HorseRDR\HorseRDR\obj\Debug\net9.0\ref\HorseRDR.dll
+K:\ORIS\HorsesRDR\HorseRDR\HorseRDR\obj\Debug\net9.0\HorseRDR.sourcelink.json

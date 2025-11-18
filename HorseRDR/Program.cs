@@ -1,6 +1,12 @@
+using HorseRDR.Controllers;
+using HorseRDR.Models;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+builder.Services.AddControllers();
+builder.Services.AddEndpointsApiExplorer();
+
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 
@@ -11,10 +17,7 @@ if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
 }
-
+app.MapControllers();
 app.UseHttpsRedirection();
-
-
 app.MapGet("/", () => "Hello World!");
-
 app.Run();

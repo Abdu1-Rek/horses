@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HorseRDR")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8cbda435c9a21c2b0a1cb439120f6d7209280c94")]
 [assembly: System.Reflection.AssemblyProductAttribute("HorseRDR")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HorseRDR")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
