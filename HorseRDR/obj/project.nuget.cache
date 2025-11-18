@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "1ZfnM7lDW1g=",
+  "success": true,
+  "projectFilePath": "K:\\ORIS\\HorsesRDR\\HorseRDR\\HorseRDR\\HorseRDR.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\almaz\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\almaz\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
