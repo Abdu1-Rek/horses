@@ -1,11 +1,17 @@
 using HorseRDR.Controllers;
+using HorseRDR.Data;
+using Microsoft.EntityFrameworkCore;
 using HorseRDR.Models;
+using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
+
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
@@ -16,8 +22,14 @@ var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
+    app.MapScalarApiReference();
 }
-app.MapControllers();
+
+
 app.UseHttpsRedirection();
+
+app.UseAuthorization();
+
+app.MapControllers();
 app.MapGet("/", () => "Hello World!");
 app.Run();
